@@ -72,6 +72,7 @@
   "ad_client": "",
   "ad_slot_banner": "",
   "ad_slot_sidebar": "",
+  "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
   "similar_games": [
     {
       "slug": "slope-rider",
@@ -143,7 +144,8 @@
           "q": "¿Qué tipo de juego es Slope Rider?",
           "a": "Slope Rider es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
     },
     {
       "slug": "slope-2",
@@ -215,7 +217,8 @@
           "q": "¿Qué tipo de juego es Slope 2?",
           "a": "Slope 2 es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
     },
     {
       "slug": "curve-rush",
@@ -287,7 +290,8 @@
           "q": "¿Qué tipo de juego es Curve Rush?",
           "a": "Curve Rush es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": ""
     },
     {
       "slug": "slide-down",
@@ -359,7 +363,8 @@
           "q": "¿Qué tipo de juego es Slide Down?",
           "a": "Slide Down es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": ""
     },
     {
       "slug": "snow-road",
@@ -431,7 +436,8 @@
           "q": "¿Qué tipo de juego es Snow Road?",
           "a": "Snow Road es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": ""
     },
     {
       "slug": "ball-orbit",
@@ -503,7 +509,8 @@
           "q": "¿Qué tipo de juego es Ball Orbit?",
           "a": "Ball Orbit es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
-      ]
+      ],
+      "google_site_verification": ""
     }
   ]
 }
