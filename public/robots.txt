@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slope-rider-3d.github.io/sitemap-index.xml
