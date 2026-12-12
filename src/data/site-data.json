@@ -73,6 +73,8 @@
   "ad_slot_banner": "",
   "ad_slot_sidebar": "",
   "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+  "tracking_src": "https://umami.toolpings.com/script.js",
+  "tracking_website_id": "dd6cc1cc-a015-4366-b447-f5a41b1a59e0",
   "similar_games": [
     {
       "slug": "slope-rider",
@@ -145,7 +147,9 @@
           "a": "Slope Rider es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+      "tracking_src": "https://umami.toolpings.com/script.js",
+      "tracking_website_id": "8bddb799-614d-4240-917e-307031f8c378"
     },
     {
       "slug": "slope-2",
@@ -218,7 +222,9 @@
           "a": "Slope 2 es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+      "tracking_src": "https://umami.toolpings.com/script.js",
+      "tracking_website_id": "ee44fb90-7c88-44d1-9e57-d9985e5a156f"
     },
     {
       "slug": "curve-rush",
@@ -291,7 +297,9 @@
           "a": "Curve Rush es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     },
     {
       "slug": "slide-down",
@@ -364,7 +372,9 @@
           "a": "Slide Down es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     },
     {
       "slug": "snow-road",
@@ -437,7 +447,9 @@
           "a": "Snow Road es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     },
     {
       "slug": "ball-orbit",
@@ -510,7 +522,9 @@
           "a": "Ball Orbit es un juego de navegador de Pendientes y Runner ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     }
   ]
 }
